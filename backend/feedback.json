@@ -1,0 +1,20 @@
+[
+  {
+    "id": "0711865f-4dc8-4f0c-b992-ff0884395eaa",
+    "name": "js",
+    "email": "js@gmail.com",
+    "message": "good one!",
+    "category": "general",
+    "rating": 4,
+    "timestamp": "2026-03-31T05:36:39.794453"
+  },
+  {
+    "id": "281e088b-0f1e-4075-88e2-72b7cab8e3c4",
+    "name": "js",
+    "email": "js@gmail.com",
+    "message": "good platform\n\n",
+    "category": "bug",
+    "rating": 4,
+    "timestamp": "2026-03-31T05:37:31.027150"
+  }
+]

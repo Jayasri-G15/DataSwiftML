@@ -1,0 +1,118 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Roboto:wght@300;400;500&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: #4f46e5;
+    --color-accent: #22c55e;
+    --color-bg: #ffffff;
+    --color-surface: #f8fafc;
+    --color-border: #e2e8f0;
+    --color-text: #0f172a;
+    --color-muted: #64748b;
+  }
+
+  .dark {
+    --color-bg: #0f172a;
+    --color-surface: #1e293b;
+    --color-border: #334155;
+    --color-text: #f1f5f9;
+    --color-muted: #94a3b8;
+  }
+
+  * {
+    @apply border-[var(--color-border)];
+  }
+
+  body {
+    @apply bg-[var(--color-bg)] text-[var(--color-text)] font-roboto antialiased transition-colors duration-300;
+  }
+
+  h1, h2 {
+    @apply font-poppins;
+  }
+
+  h3, h4 {
+    @apply font-inter;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] shadow-sm p-6 transition-all duration-200;
+  }
+
+  .card-hover {
+    @apply card hover:shadow-lg hover:shadow-primary-500/10 hover:-translate-y-0.5;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary font-inter font-semibold text-white text-sm
+           shadow-lg shadow-primary-500/25 hover:bg-primary-600 active:scale-95
+           transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2;
+  }
+
+  .btn-accent {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-accent font-inter font-semibold text-white text-sm
+           shadow-lg shadow-accent-500/25 hover:bg-accent-600 active:scale-95
+           transition-all duration-200;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-xl font-inter text-sm text-[var(--color-text)]
+           hover:bg-[var(--color-border)] active:scale-95 transition-all duration-200;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-[var(--color-border)] bg-[var(--color-bg)] px-4 py-3
+           text-sm text-[var(--color-text)] placeholder:text-[var(--color-muted)]
+           focus:outline-none focus:ring-2 focus:ring-primary-500 transition-all duration-200;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  .badge-primary {
+    @apply badge bg-primary-50 text-primary dark:bg-primary-700 dark:text-primary-100;
+  }
+
+  .badge-accent {
+    @apply badge bg-accent-50 text-accent-600 dark:bg-accent-600 dark:text-white;
+  }
+
+  .section-title {
+    @apply font-poppins text-2xl font-bold text-[var(--color-text)];
+  }
+
+  .section-subtitle {
+    @apply font-inter text-[var(--color-muted)] mt-1;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-primary bg-clip-text text-transparent;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-[var(--color-border)];
+  }
+}
